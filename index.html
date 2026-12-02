@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>あまみ求人（試作）｜奄美の仕事を探す</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: #2b2b2b; background: #f7f4ee; line-height: 1.7; font-size: 16px;
+  }
+  .sample-bar { background: #444; color: #fff; text-align: center; font-size: 13px; padding: 6px 10px; }
+  header.hero {
+    background: linear-gradient(160deg, #2e6b62 0%, #5d7f79 100%);
+    color: #fff; padding: 40px 20px 32px; text-align: center;
+  }
+  header.hero h1 { font-size: 26px; line-height: 1.45; margin-bottom: 8px; }
+  header.hero p { font-size: 15px; opacity: .95; }
+  main { max-width: 640px; margin: 0 auto; padding: 0 16px 60px; }
+  .count { margin-top: 18px; font-size: 14px; color: #666; }
+  .job {
+    display: block; background: #fff; border-radius: 12px; padding: 20px 18px;
+    margin-top: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.06);
+    text-decoration: none; color: inherit;
+  }
+  .job .tag {
+    display: inline-block; background: #eef4f2; color: #2e6b62;
+    font-weight: bold; font-size: 12px; padding: 2px 10px; border-radius: 999px; margin-bottom: 8px;
+  }
+  .job h2 { font-size: 19px; line-height: 1.5; margin-bottom: 4px; }
+  .job .company { font-size: 14px; color: #666; margin-bottom: 8px; }
+  .job .pay { font-size: 18px; font-weight: bold; color: #b3541e; }
+  .job .meta { font-size: 14px; color: #666; margin-top: 4px; }
+  .job .meta span + span::before { content: "｜"; color: #ccc; margin: 0 4px; }
+  .about {
+    background: #fff; border-radius: 12px; padding: 20px 18px;
+    margin-top: 22px; box-shadow: 0 1px 4px rgba(0,0,0,.06); font-size: 14px;
+  }
+  .about h2 { font-size: 17px; color: #2e6b62; margin-bottom: 8px; }
+  footer { text-align: center; font-size: 13px; color: #888; padding: 26px 10px 10px; }
+</style>
+</head>
+<body>
+
+<div class="sample-bar">これは試作サイトです（会社名・条件はすべて架空の設定です）</div>
+
+<header class="hero">
+  <h1>あまみ求人（試作）</h1>
+  <p>奄美の仕事を、給与・休日・1日の流れまで分かる形で。</p>
+</header>
+
+<main>
+  <p class="count">求人の見本：5件（すべて架空です。いま募集している求人ではありません）</p>
+  <p class="count"><a href="service.html">事業所の方へ（サービス案内・料金）</a>｜<a href="samples.html">求人票の書き直し見本</a></p>
+
+  <a class="job" href="jobs/yamazakura.html">
+    <span class="tag">未経験OK</span>
+    <h2>大工見習い募集 ― 道具の名前から教えます</h2>
+    <p class="company">やまざくら工務店（従業員8名）｜住宅の新築・リフォーム</p>
+    <p class="pay">月給 210,000円〜</p>
+    <p class="meta"><span>奄美市名瀬</span><span>正社員</span><span>年間休日105日</span></p>
+  </a>
+
+  <a class="job" href="jobs/cafe.html">
+    <span class="tag">未経験OK・シフト相談可</span>
+    <h2>カフェスタッフ募集 ― 島の食材を出す小さなカフェ</h2>
+    <p class="company">カフェうみねこ（従業員5名）｜カフェ・軽食</p>
+    <p class="pay">時給 1,100円〜</p>
+    <p class="meta"><span>奄美市名瀬</span><span>パート・アルバイト</span><span>週3日〜</span></p>
+  </a>
+
+  <div class="job">
+    <span class="tag">資格取得支援あり</span>
+    <h2>介護スタッフ募集 ― 夜勤なし・日勤のみ</h2>
+    <p class="company">デイサービスひまわり（従業員12名）｜介護・デイサービス</p>
+    <p class="pay">月給 200,000円〜</p>
+    <p class="meta"><span>奄美市名瀬</span><span>正社員</span><span>年間休日110日</span></p>
+    <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
+  </div>
+
+  <div class="job">
+    <span class="tag">未経験OK</span>
+    <h2>宿のフロント・清掃スタッフ募集</h2>
+    <p class="company">ゲストハウスあまみ（従業員6名）｜宿泊・観光</p>
+    <p class="pay">時給 1,050円〜</p>
+    <p class="meta"><span>奄美市笠利町</span><span>パート・アルバイト</span><span>週2日〜</span></p>
+    <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
+  </div>
+
+  <div class="job">
+    <span class="tag">土日休み相談可</span>
+    <h2>農産物直売所の販売スタッフ募集</h2>
+    <p class="company">あまみ市場（従業員10名）｜小売・直売所</p>
+    <p class="pay">時給 1,050円〜</p>
+    <p class="meta"><span>奄美市名瀬</span><span>パート・アルバイト</span><span>午前のみ可</span></p>
+    <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
+  </div>
+
+  <section class="about">
+    <h2>このサイトについて（見本）</h2>
+    <p>地元の小さな会社・お店の求人を、給与・休日・1日の流れまで分かる形で載せる求人サイトです。いまは準備中で、載っている求人はすべて架空の見本です。</p>
+    <p style="margin-top:8px;">事業所の方へ：求人票の書き直しと求人ページの作成・掲載をします。料金は応募1件あたり5,000円で、初期費用・月額はかかりません。くわしくは<a href="service.html">サービス案内</a>をご覧ください。</p>
+    <p style="margin-top:8px; font-size:13px; color:#666;">※応募フォームは、契約した事業所の求人ページでだけ使えます。見本ページからは送信されません。</p>
+  </section>
+
+  <footer>あまみ求人（試作）｜会社名・条件はすべて架空です</footer>
+</main>
+
+</body>
+</html>
