@@ -1,0 +1,29 @@
+/* あまみ求人：全ページ共通。色は役の名前で持ち、色を変えるときは :root だけを入れかえる */
+:root {
+  --hero-a: #2e6b62; --hero-b: #5d7f79; --hero-ink: #fff;
+  --main: #2e6b62; --on-main: #fff;
+  --accent: #b3541e; --on-accent: #fff; --em: #b3541e;
+  --bg: #f7f4ee; --soft: #eef4f2;
+  --bar-bg: #444; --bar-ink: #fff;
+  --ink: #2b2b2b; --ink-2: #666; --ink-3: #6b6b6b;
+}
+
+/* 日本語の改行：言葉の途中で折らない（Chrome は lang="ja" で文節ごとに折る）。行の頭に1〜2文字だけ残さない */
+body { word-break: auto-phrase; line-break: strict; }
+h1, h2, h3, header p, .price, .pay, .catch { text-wrap: balance; }
+p, li, td, th { text-wrap: pretty; }
+
+/* 募集要項の表：スマホでは「項目名」を上、「中身」を下に置く（右の列が狭くなって何度も折れるため） */
+@media (max-width: 560px) {
+  table, tbody, tr, th, td { display: block; width: auto; }
+  tr { border-bottom: 1px solid #eee; padding: 10px 0; }
+  th, td { border: 0; padding: 0 4px; }
+  th { width: auto; background: none; font-size: 14px; margin-bottom: 2px; }
+}
+
+/* 会社名（従業員の数まで）と金額は、途中で折らずにひとかたまりで次の行へ送る */
+.nw, span.pay { display: inline-block; }
+/* 文の中のリンクも、ページの色に合わせる */
+a { color: var(--main); }
+/* 求人一覧の見出し：職種のあとの一言は次の行に（「―」が行の頭に来ないように） */
+.job h2 .sub { display: block; }

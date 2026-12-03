@@ -10,30 +10,30 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
-    color: #2b2b2b; background: #f7f4ee; line-height: 1.7; font-size: 16px;
+    color: var(--ink); background: var(--bg); line-height: 1.7; font-size: 16px;
   }
-  .sample-bar { background: #444; color: #fff; text-align: center; font-size: 13px; padding: 6px 10px; }
+  .sample-bar { background: var(--bar-bg); color: var(--bar-ink); text-align: center; font-size: 13px; padding: 6px 10px; }
   header.hero {
-    background: linear-gradient(160deg, #2e6b62 0%, #5d7f79 100%);
-    color: #fff; padding: 44px 20px 36px; text-align: center;
+    background: linear-gradient(160deg, var(--hero-a) 0%, var(--hero-b) 100%);
+    color: var(--hero-ink); padding: 44px 20px 36px; text-align: center;
   }
   header.hero .catch {
-    display: inline-block; background: #fff; color: #2e6b62;
+    display: inline-block; background: #fff; color: var(--main);
     font-weight: bold; font-size: 13px; padding: 3px 12px; border-radius: 999px; margin-bottom: 14px;
   }
   header.hero h1 { font-size: 26px; line-height: 1.45; margin-bottom: 10px; }
   header.hero p { font-size: 15px; opacity: .95; }
   main { max-width: 640px; margin: 0 auto; padding: 0 16px 120px; }
-  .back { display: block; margin-top: 16px; font-size: 14px; color: #2e6b62; }
+  .back { display: block; margin-top: 16px; font-size: 14px; color: var(--main); }
   section {
     background: #fff; border-radius: 12px; padding: 22px 18px;
     margin-top: 18px; box-shadow: 0 1px 4px rgba(0,0,0,.06);
   }
-  h2 { font-size: 19px; color: #2e6b62; border-left: 5px solid #5d7f79; padding-left: 10px; margin-bottom: 12px; }
-  .pay { font-size: 22px; font-weight: bold; color: #b3541e; }
+  h2 { font-size: 19px; color: var(--main); border-left: 5px solid var(--main); padding-left: 10px; margin-bottom: 12px; }
+  .pay { font-size: 22px; font-weight: bold; color: var(--em); }
   table { width: 100%; border-collapse: collapse; font-size: 15px; }
   th, td { padding: 9px 8px; border-bottom: 1px solid #eee; text-align: left; vertical-align: top; }
-  th { width: 32%; color: #2e6b62; font-weight: bold; background: #f2f6f5; }
+  th { width: 32%; color: var(--main); font-weight: bold; background: var(--soft); }
   ul { padding-left: 20px; }
   li { margin-bottom: 4px; }
   .cta-bar {
@@ -46,19 +46,20 @@
     flex: 1; max-width: 300px; text-align: center; text-decoration: none;
     padding: 13px 8px; border-radius: 10px; font-weight: bold; font-size: 16px;
   }
-  .btn-tel { background: #fff; color: #b3541e; border: 2px solid #b3541e; }
-  .btn-form { background: #b3541e; color: #fff; border: 2px solid #b3541e; }
+  .btn-tel { background: #fff; color: var(--em); border: 2px solid var(--em); }
+  .btn-form { background: var(--accent); color: var(--on-accent); border: 2px solid var(--accent); }
   form.apply label { display: block; font-weight: bold; margin: 14px 0 5px; font-size: 15px; }
   form.apply input, form.apply select, form.apply textarea {
     width: 100%; padding: 11px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; background: #fff;
   }
   form.apply button {
     width: 100%; margin-top: 18px; padding: 14px; border: none; border-radius: 10px;
-    background: #b3541e; color: #fff; font-size: 17px; font-weight: bold; cursor: pointer;
+    background: var(--accent); color: var(--on-accent); font-size: 17px; font-weight: bold; cursor: pointer;
   }
-  .note { font-size: 13px; color: #666; margin-top: 10px; }
-  footer { text-align: center; font-size: 13px; color: #888; padding: 26px 10px 10px; }
+  .note { font-size: 13px; color: var(--ink-2); margin-top: 10px; }
+  footer { text-align: center; font-size: 13px; color: var(--ink-3); padding: 26px 10px 10px; }
 </style>
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
 
@@ -67,7 +68,7 @@
 <header class="hero">
   <span class="catch">未経験OK・シフト相談可</span>
   <h1>カフェスタッフ募集<br>島の食材を出す小さなカフェ</h1>
-  <p>カフェうみねこ（従業員5名）｜カフェ・軽食</p>
+  <p><span class="nw">カフェうみねこ（従業員5名）</span><br>カフェ・軽食</p>
 </header>
 
 <main>

@@ -8,41 +8,42 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
-    color: #2b2b2b; background: #f7f4ee; line-height: 1.7; font-size: 16px;
+    color: var(--ink); background: var(--bg); line-height: 1.7; font-size: 16px;
   }
-  .sample-bar { background: #444; color: #fff; text-align: center; font-size: 13px; padding: 6px 10px; }
+  .sample-bar { background: var(--bar-bg); color: var(--bar-ink); text-align: center; font-size: 13px; padding: 6px 10px; }
   header.hero {
-    background: linear-gradient(160deg, #2e6b62 0%, #5d7f79 100%);
-    color: #fff; padding: 40px 20px 32px; text-align: center;
+    background: linear-gradient(160deg, var(--hero-a) 0%, var(--hero-b) 100%);
+    color: var(--hero-ink); padding: 40px 20px 32px; text-align: center;
   }
   header.hero h1 { font-size: 26px; line-height: 1.45; margin-bottom: 8px; }
   header.hero p { font-size: 15px; opacity: .95; }
   main { max-width: 640px; margin: 0 auto; padding: 0 16px 60px; }
-  .count { margin-top: 18px; font-size: 14px; color: #666; }
+  .count { margin-top: 18px; font-size: 14px; color: var(--ink-2); }
   .job {
     display: block; background: #fff; border-radius: 12px; padding: 20px 18px;
     margin-top: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.06);
     text-decoration: none; color: inherit;
   }
   .job .tag {
-    display: inline-block; background: #eef4f2; color: #2e6b62;
+    display: inline-block; background: var(--soft); color: var(--main);
     font-weight: bold; font-size: 12px; padding: 2px 10px; border-radius: 999px; margin-bottom: 8px;
   }
   .job h2 { font-size: 19px; line-height: 1.5; margin-bottom: 4px; }
-  .job .company { font-size: 14px; color: #666; margin-bottom: 8px; }
-  .job .pay { font-size: 18px; font-weight: bold; color: #b3541e; }
-  .job .meta { font-size: 14px; color: #666; margin-top: 4px; }
+  .job .company { font-size: 14px; color: var(--ink-2); margin-bottom: 8px; }
+  .job .pay { font-size: 18px; font-weight: bold; color: var(--em); }
+  .job .meta { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
   .job .meta span + span::before { content: "｜"; color: #ccc; margin: 0 4px; }
   .about {
     background: #fff; border-radius: 12px; padding: 20px 18px;
     margin-top: 22px; box-shadow: 0 1px 4px rgba(0,0,0,.06); font-size: 14px;
   }
-  .about h2 { font-size: 17px; color: #2e6b62; margin-bottom: 8px; }
-  .biz { display: block; margin-top: 18px; background: #fff; border: 2px solid #b3541e; border-radius: 12px; padding: 16px 18px; text-decoration: none; color: inherit; }
-  .biz strong { display: block; color: #b3541e; font-size: 17px; margin-bottom: 4px; }
-  .biz .go { display: block; margin-top: 10px; background: #b3541e; color: #fff; text-align: center; font-weight: bold; padding: 10px; border-radius: 10px; }
-  footer { text-align: center; font-size: 13px; color: #888; padding: 26px 10px 10px; }
+  .about h2 { font-size: 17px; color: var(--main); margin-bottom: 8px; }
+  .biz { display: block; margin-top: 18px; background: #fff; border: 2px solid var(--em); border-radius: 12px; padding: 16px 18px; text-decoration: none; color: inherit; }
+  .biz strong { display: block; color: var(--em); font-size: 17px; margin-bottom: 4px; }
+  .biz .go { display: block; margin-top: 10px; background: var(--accent); color: var(--on-accent); text-align: center; font-weight: bold; padding: 10px; border-radius: 10px; }
+  footer { text-align: center; font-size: 13px; color: var(--ink-3); padding: 26px 10px 10px; }
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
@@ -64,24 +65,24 @@
 
   <a class="job" href="jobs/yamazakura.html">
     <span class="tag">未経験OK</span>
-    <h2>大工見習い募集 ― 道具の名前から教えます</h2>
-    <p class="company">やまざくら工務店（従業員8名）｜住宅の新築・リフォーム</p>
+    <h2>大工見習い募集<span class="sub">道具の名前から教えます</span></h2>
+    <p class="company"><span class="nw">やまざくら工務店（従業員8名）</span>｜住宅の新築・リフォーム</p>
     <p class="pay">月給 210,000円〜</p>
     <p class="meta"><span>奄美市名瀬</span><span>正社員</span><span>年間休日105日</span></p>
   </a>
 
   <a class="job" href="jobs/cafe.html">
     <span class="tag">未経験OK・シフト相談可</span>
-    <h2>カフェスタッフ募集 ― 島の食材を出す小さなカフェ</h2>
-    <p class="company">カフェうみねこ（従業員5名）｜カフェ・軽食</p>
+    <h2>カフェスタッフ募集<span class="sub">島の食材を出す小さなカフェ</span></h2>
+    <p class="company"><span class="nw">カフェうみねこ（従業員5名）</span>｜カフェ・軽食</p>
     <p class="pay">時給 1,100円〜</p>
     <p class="meta"><span>奄美市名瀬</span><span>パート・アルバイト</span><span>週3日〜</span></p>
   </a>
 
   <div class="job">
     <span class="tag">資格取得支援あり</span>
-    <h2>介護スタッフ募集 ― 夜勤なし・日勤のみ</h2>
-    <p class="company">デイサービスひまわり（従業員12名）｜介護・デイサービス</p>
+    <h2>介護スタッフ募集<span class="sub">夜勤なし・日勤のみ</span></h2>
+    <p class="company"><span class="nw">デイサービスひまわり（従業員12名）</span>｜介護・デイサービス</p>
     <p class="pay">月給 200,000円〜</p>
     <p class="meta"><span>奄美市名瀬</span><span>正社員</span><span>年間休日110日</span></p>
     <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
@@ -90,7 +91,7 @@
   <div class="job">
     <span class="tag">未経験OK</span>
     <h2>宿のフロント・清掃スタッフ募集</h2>
-    <p class="company">ゲストハウスあまみ（従業員6名）｜宿泊・観光</p>
+    <p class="company"><span class="nw">ゲストハウスあまみ（従業員6名）</span>｜宿泊・観光</p>
     <p class="pay">時給 1,050円〜</p>
     <p class="meta"><span>奄美市笠利町</span><span>パート・アルバイト</span><span>週2日〜</span></p>
     <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
@@ -99,7 +100,7 @@
   <div class="job">
     <span class="tag">土日休み相談可</span>
     <h2>農産物直売所の販売スタッフ募集</h2>
-    <p class="company">あまみ市場（従業員10名）｜小売・直売所</p>
+    <p class="company"><span class="nw">あまみ市場（従業員10名）</span>｜小売・直売所</p>
     <p class="pay">時給 1,050円〜</p>
     <p class="meta"><span>奄美市名瀬</span><span>パート・アルバイト</span><span>午前のみ可</span></p>
     <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
@@ -109,7 +110,7 @@
     <h2>このサイトについて（見本）</h2>
     <p>地元の小さな会社・お店の求人を、給与・休日・1日の流れまで分かる形で載せる求人サイトです。いまは準備中で、載っている求人はすべて架空の見本です。</p>
     <p style="margin-top:8px;">事業所の方へ：求人票の書き直しと求人ページの作成・掲載をします。料金は応募1件あたり5,000円で、初期費用・月額はかかりません。くわしくは<a href="service.html">サービス案内</a>をご覧ください。</p>
-    <p style="margin-top:8px; font-size:13px; color:#666;">※応募フォームは、契約した事業所の求人ページでだけ使えます。見本ページからは送信されません。</p>
+    <p style="margin-top:8px; font-size:13px; color:var(--ink-2);">※応募フォームは、契約した事業所の求人ページでだけ使えます。見本ページからは送信されません。</p>
   </section>
 
   <footer>あまみ求人（試作）｜会社名・条件はすべて架空です</footer>

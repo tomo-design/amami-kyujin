@@ -8,12 +8,12 @@
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
-    color: #2b2b2b; background: #f7f4ee; line-height: 1.7; font-size: 16px;
+    color: var(--ink); background: var(--bg); line-height: 1.7; font-size: 16px;
   }
-  .sample-bar { background: #444; color: #fff; text-align: center; font-size: 13px; padding: 6px 10px; }
+  .sample-bar { background: var(--bar-bg); color: var(--bar-ink); text-align: center; font-size: 13px; padding: 6px 10px; }
   header.hero {
-    background: linear-gradient(160deg, #2e6b62 0%, #5d7f79 100%);
-    color: #fff; padding: 40px 20px 32px; text-align: center;
+    background: linear-gradient(160deg, var(--hero-a) 0%, var(--hero-b) 100%);
+    color: var(--hero-ink); padding: 40px 20px 32px; text-align: center;
   }
   header.hero h1 { font-size: 24px; line-height: 1.5; margin-bottom: 8px; }
   header.hero p { font-size: 15px; opacity: .95; }
@@ -22,26 +22,27 @@
     background: #fff; border-radius: 12px; padding: 22px 18px;
     margin-top: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06);
   }
-  section.card h2 { font-size: 18px; color: #2e6b62; margin-bottom: 10px; }
+  section.card h2 { font-size: 18px; color: var(--main); margin-bottom: 10px; }
   section.card h3 { font-size: 16px; margin: 14px 0 4px; }
   section.card ul { padding-left: 1.2em; }
   section.card li { margin-top: 4px; }
-  .price { font-size: 20px; font-weight: bold; color: #b3541e; }
-  .note { font-size: 13px; color: #666; margin-top: 6px; }
+  .price { font-size: 20px; font-weight: bold; color: var(--em); }
+  .note { font-size: 13px; color: var(--ink-2); margin-top: 6px; }
   .step { margin-top: 12px; }
   .step .num {
-    display: inline-block; background: #2e6b62; color: #fff; font-weight: bold;
+    display: inline-block; background: var(--main); color: var(--on-main); font-weight: bold;
     font-size: 13px; width: 24px; height: 24px; line-height: 24px; text-align: center;
     border-radius: 50%; margin-right: 8px; vertical-align: middle;
   }
   .step strong { font-size: 16px; }
   .cta {
-    display: block; background: #b3541e; color: #fff; text-align: center;
+    display: block; background: var(--accent); color: var(--on-accent); text-align: center;
     font-weight: bold; font-size: 17px; padding: 14px; border-radius: 12px;
     margin-top: 16px; text-decoration: none;
   }
-  footer { text-align: center; font-size: 13px; color: #888; padding: 26px 10px 10px; }
+  footer { text-align: center; font-size: 13px; color: var(--ink-3); padding: 26px 10px 10px; }
 </style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
@@ -53,7 +54,7 @@
 </header>
 
 <main>
-  <p style="margin-top:16px;font-size:14px;"><a href="index.html" style="color:#2e6b62;">← トップ</a>｜<a href="samples.html" style="color:#2e6b62;">書き直し見本を見る</a></p>
+  <p style="margin-top:16px;font-size:14px;"><a href="index.html" style="color:var(--main);">← トップ</a>｜<a href="samples.html" style="color:var(--main);">書き直し見本を見る</a></p>
 
   <section class="card">
     <p class="price">応募1件 5,000円だけ</p>
@@ -94,8 +95,8 @@
     <ul>
       <li>初期費用・月額費用はありません</li>
       <li><strong>応募がゼロなら、費用もゼロです</strong></li>
-      <li>「応募」の数え方：当サイトの求人ページの応募フォームの送信が完了したら1件と数えます。同一人物の重複送信、明らかないたずら・誤送信は除きます</li>
-      <li>数えられるのは当サイト（フォーム）経由の応募だけです。ハローワーク経由の応募は当方では数えられないため、課金の対象になりません（ハローワークの求人票の書き直し自体は行います）</li>
+      <li>「応募」の数え方：このサイトの応募フォームから送られた1回を1件と数えます（同じ人の重ねての送信、明らかないたずら・誤送信は除きます）</li>
+      <li>ハローワーク経由の応募は、こちらでは数えられないので料金はかかりません（ハローワーク用の求人票の書き直しはします）</li>
       <li>含まれるもの：求人票の書き直し（1職種分）、求人ページ1ページの作成・掲載、確認時の修正、応募の取り次ぎ</li>
     </ul>
   </section>
