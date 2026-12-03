@@ -140,3 +140,17 @@ ul.day b { display: inline-block; min-width: 3.4em; color: var(--main); font-siz
 .voice .who::before { background: var(--main) ; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%278%27%20r%3D%274%27%2F%3E%3Cpath%20d%3D%27M4%2021a8%208%200%200%201%2016%200%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%278%27%20r%3D%274%27%2F%3E%3Cpath%20d%3D%27M4%2021a8%208%200%200%201%2016%200%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
 section .pay { font-size: 26px !important; font-weight: 900; }
 .cta-bar a { border-radius: 999px !important; }
+
+/* 2026-12-03 社長「唯一無二のページを。キャラは ゲコ吉だけ」→ 整備士ガエル「ゲコ吉」を島の仕事案内係に（ジェミニーと決めた）。
+   一言は5か所だけ。料金・給与のまわりと求人の本文には出さない。動きは4回で止まる */
+.gk { display: flex; align-items: flex-end; gap: 8px; margin: 14px 0 6px; text-align: left; }
+header.hero .gk { justify-content: center; margin: 16px auto 22px; max-width: 420px; }
+.gk svg { flex: none; width: 72px; height: 72px; }
+header.hero .gk svg { width: 88px; height: 88px; }
+.gk .say { position: relative; margin: 0 0 14px 6px; background: #fff; color: #15201A; border: 2px solid #15201A; border-radius: 16px; padding: 8px 13px; font-size: 15px; font-weight: 700; line-height: 1.6; opacity: 1; }
+.gk .say::before { content: ""; position: absolute; left: -9px; bottom: 12px; width: 14px; height: 14px; background: #fff; border-left: 2px solid #15201A; border-bottom: 2px solid #15201A; transform: rotate(45deg); }
+.gk-eyes { transform-box: fill-box; transform-origin: center; animation: gk-blink 4.5s 4; }
+.gk-wrench { transform-box: view-box; transform-origin: 103px 77px; animation: gk-wag 2.6s ease-in-out 4; }
+@keyframes gk-blink { 0%, 92%, 100% { transform: none; } 95% { transform: scaleY(.12); } }
+@keyframes gk-wag { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+@media (prefers-reduced-motion: reduce) { .gk-eyes, .gk-wrench { animation: none; } }
