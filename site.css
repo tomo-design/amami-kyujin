@@ -27,3 +27,108 @@ p, li, td, th { text-wrap: pretty; }
 a { color: var(--main); }
 /* 求人一覧の見出し：職種のあとの一言は次の行に（「―」が行の頭に来ないように） */
 .job h2 .sub { display: block; }
+
+/* design: デザインを前に出す（2026-12-03 社長「デザインをもっと前面にだして」・ジェミニーと打ち合わせ）。この下は design-css.js が作る */
+h1, h2, h3, .price, .pay, .catch, .label, .tag, .biz strong, .badge, .cta, .go, .cta-bar a, button, .flow li::before, .step .num, .day b {
+  font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+h1 { font-weight: 900; letter-spacing: .02em; }
+h2 { font-weight: 900; }
+
+/* 上の帯：島の形と波、右上に太陽 */
+header.hero {
+  position: relative; overflow: hidden; padding-bottom: 78px !important;
+  background: radial-gradient(circle at calc(100% - 26px) 22px, color-mix(in srgb, var(--accent) 88%, transparent) 0 30px, transparent 31px),
+              linear-gradient(160deg, var(--hero-a) 0%, var(--hero-b) 100%) !important;
+}
+header.hero > * { position: relative; z-index: 1; }
+header.hero h1 { font-size: 28px !important; }
+header.hero::before, header.hero::after { content: ""; position: absolute; left: 0; right: 0; pointer-events: none; }
+header.hero::before { bottom: 16px; height: 54px; background: color-mix(in srgb, var(--hero-ink) 14%, transparent); -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20400%2060%27%20fill%3D%27black%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2060%20L0%2046%20C40%2042%2062%2024%2092%2022%20C122%2020%20140%2036%20170%2034%20C200%2032%20218%2012%20252%2010%20C286%208%20302%2030%20332%2034%20C356%2037%20380%2040%20400%2042%20L400%2060Z%27%2F%3E%3C%2Fsvg%3E") bottom / 100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20400%2060%27%20fill%3D%27black%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2060%20L0%2046%20C40%2042%2062%2024%2092%2022%20C122%2020%20140%2036%20170%2034%20C200%2032%20218%2012%20252%2010%20C286%208%20302%2030%20332%2034%20C356%2037%20380%2040%20400%2042%20L400%2060Z%27%2F%3E%3C%2Fsvg%3E") bottom / 100% 100% no-repeat; }
+header.hero::after { bottom: -1px; height: 34px; background: var(--bg); -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20400%2040%27%20fill%3D%27black%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2022%20C%2070%206%20130%206%20200%2020%20S%20330%2036%20400%2014%20L400%2040%20L0%2040Z%27%2F%3E%3C%2Fsvg%3E") bottom / 100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20400%2040%27%20fill%3D%27black%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%2022%20C%2070%206%20130%206%20200%2020%20S%20330%2036%20400%2014%20L400%2040%20L0%2040Z%27%2F%3E%3C%2Fsvg%3E") bottom / 100% 100% no-repeat; }
+header.hero .catch { box-shadow: 0 2px 0 rgba(0,0,0,.12); }
+
+/* カードと見出し */
+main section, section.card, .job, .about { border-radius: 16px !important; box-shadow: 0 2px 12px rgba(0,0,0,.06) !important; }
+main section h2, section.card h2, .about h2 { border-left: 0 !important; padding-left: 0 !important; font-size: 20px; color: var(--main); }
+main section h2::after, section.card h2::after, .about h2::after, .list-h::after {
+  content: ""; display: block; width: 36px; height: 4px; border-radius: 4px; background: var(--accent); margin-top: 6px;
+}
+
+/* トップ：事業所の方への入口を、色の面で大きく */
+.biz { background: linear-gradient(160deg, var(--hero-a), var(--hero-b)) !important; color: var(--hero-ink) !important; border: 0 !important; border-radius: 18px !important; padding: 20px !important; margin-top: -26px !important; position: relative; z-index: 2; box-shadow: 0 6px 18px rgba(0,0,0,.15); font-size: 15px; }
+.biz strong { color: var(--hero-ink) !important; font-size: 21px !important; font-weight: 900; }
+.biz .go { font-size: 17px; padding: 13px !important; border-radius: 999px !important; margin-top: 14px !important; box-shadow: 0 3px 0 rgba(0,0,0,.18); }
+.list-h { font-size: 22px; font-weight: 900; color: var(--main); margin-top: 26px; }
+.list-h + .count { margin-top: 6px; }
+
+/* 求人カード：右上に職種のアイコン、金額を大きく、勤務地などにアイコン */
+.job { position: relative; padding: 20px 18px 18px !important; }
+.job[data-cat] .tag, .job[data-cat] h2 { margin-right: 58px; }
+.job[data-cat]::before { content: ""; position: absolute; top: 16px; right: 16px; width: 50px; height: 50px; border-radius: 50%; background: var(--soft); }
+.job[data-cat]::after { content: ""; position: absolute; top: 29px; right: 29px; width: 24px; height: 24px; background: var(--main); }
+.job[data-cat="build"]::after { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M3%2011l9-7%209%207%27%2F%3E%3Cpath%20d%3D%27M5%2010v10h14V10%27%2F%3E%3Cpath%20d%3D%27M10%2020v-5h4v5%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M3%2011l9-7%209%207%27%2F%3E%3Cpath%20d%3D%27M5%2010v10h14V10%27%2F%3E%3Cpath%20d%3D%27M10%2020v-5h4v5%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job[data-cat="cafe"]::after { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M4%209h13v5a5%205%200%200%201-5%205H9a5%205%200%200%201-5-5z%27%2F%3E%3Cpath%20d%3D%27M17%2010h1.5a2.5%202.5%200%200%201%200%205H17%27%2F%3E%3Cpath%20d%3D%27M8%203c0%201.5%201%201.5%201%203M12%203c0%201.5%201%201.5%201%203%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M4%209h13v5a5%205%200%200%201-5%205H9a5%205%200%200%201-5-5z%27%2F%3E%3Cpath%20d%3D%27M17%2010h1.5a2.5%202.5%200%200%201%200%205H17%27%2F%3E%3Cpath%20d%3D%27M8%203c0%201.5%201%201.5%201%203M12%203c0%201.5%201%201.5%201%203%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job[data-cat="care"]::after { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M12%2020s-7-4.4-7-10a4%204%200%200%201%207-2.6A4%204%200%200%201%2019%2010c0%205.6-7%2010-7%2010z%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M12%2020s-7-4.4-7-10a4%204%200%200%201%207-2.6A4%204%200%200%201%2019%2010c0%205.6-7%2010-7%2010z%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job[data-cat="stay"]::after { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M3%2018V7M3%2014h18v4M21%2014v-2a3%203%200%200%200-3-3h-7v5%27%2F%3E%3Ccircle%20cx%3D%277%27%20cy%3D%2711%27%20r%3D%272%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M3%2018V7M3%2014h18v4M21%2014v-2a3%203%200%200%200-3-3h-7v5%27%2F%3E%3Ccircle%20cx%3D%277%27%20cy%3D%2711%27%20r%3D%272%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job[data-cat="shop"]::after { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M4%2010h16l-1.5%209h-13z%27%2F%3E%3Cpath%20d%3D%27M8%2010l3-6M16%2010l-3-6%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M4%2010h16l-1.5%209h-13z%27%2F%3E%3Cpath%20d%3D%27M8%2010l3-6M16%2010l-3-6%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job h2 { font-size: 20px !important; font-weight: 900; }
+.job .sub { font-size: 16px; font-weight: 700; color: var(--ink-2); margin-top: 2px; }
+.job .pay { font-size: 24px !important; font-weight: 900; margin-top: 6px; }
+.job .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.job .meta span { display: inline-flex; align-items: center; gap: 5px; }
+.job .meta span::before, .job .meta span + span::before { content: "" !important; width: 15px; height: 15px; margin: 0 !important; background: var(--main); flex: none; }
+.job .meta span:nth-child(1)::before { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M12%2021s-7-6.2-7-12a7%207%200%200%201%2014%200c0%205.8-7%2012-7%2012z%27%2F%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%279%27%20r%3D%272.5%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M12%2021s-7-6.2-7-12a7%207%200%200%201%2014%200c0%205.8-7%2012-7%2012z%27%2F%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%279%27%20r%3D%272.5%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job .meta span:nth-child(2)::before { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Crect%20x%3D%273%27%20y%3D%277%27%20width%3D%2718%27%20height%3D%2713%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M9%207V5a2%202%200%200%201%202-2h2a2%202%200%200%201%202%202v2M3%2013h18%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Crect%20x%3D%273%27%20y%3D%277%27%20width%3D%2718%27%20height%3D%2713%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M9%207V5a2%202%200%200%201%202-2h2a2%202%200%200%201%202%202v2M3%2013h18%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.job .meta span:nth-child(3)::before { -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Crect%20x%3D%273%27%20y%3D%275%27%20width%3D%2718%27%20height%3D%2716%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M3%2010h18M8%203v4M16%203v4%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Crect%20x%3D%273%27%20y%3D%275%27%20width%3D%2718%27%20height%3D%2716%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M3%2010h18M8%203v4M16%203v4%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+a.job::before { transition: transform .2s; }
+a.job:hover::before { transform: scale(1.08); }
+
+/* 事業所の方へ：料金を丸い大きなバッジに */
+.price-hero { text-align: center; padding: 26px 18px !important; }
+.badge { width: 200px; height: 200px; margin: 0 auto; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 6px 0 color-mix(in srgb, var(--accent) 70%, #000), 0 10px 24px rgba(0,0,0,.12); }
+.badge small { font-size: 17px; font-weight: 700; }
+.badge b { font-size: 54px; line-height: 1.1; font-weight: 900; letter-spacing: -.01em; }
+.badge b span { font-size: 24px; margin-left: 2px; }
+.zero { list-style: none; padding: 0 !important; margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.zero li { background: var(--soft); color: var(--ink); border-radius: 999px; padding: 6px 14px !important; font-size: 15px; margin: 0 !important; }
+.zero li::before { display: none !important; }
+.zero b { color: var(--main); font-size: 18px; }
+ul.pain { list-style: none; padding: 0 !important; }
+ul.pain li { position: relative; background: var(--soft); border-radius: 14px; padding: 10px 14px !important; margin-top: 10px !important; }
+ul.pain li::before { display: none !important; }
+ul.pain li::after { content: ""; position: absolute; left: 22px; bottom: -7px; border: 8px solid transparent; border-top-color: var(--soft); border-bottom: 0; }
+section.card ul:not(.pain):not(.zero), ul.why { list-style: none; padding-left: 0 !important; }
+section.card ul:not(.pain):not(.zero) > li, ul.why > li { position: relative; padding-left: 28px; }
+section.card ul:not(.pain):not(.zero) > li::before, ul.why > li::before { content: ""; position: absolute; left: 2px; top: .38em; width: 18px; height: 18px; background: var(--main); -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M5%2012.5l4.5%204.5L19%207.5%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Cpath%20d%3D%27M5%2012.5l4.5%204.5L19%207.5%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+.step { position: relative; padding-left: 50px; margin-top: 18px !important; }
+.step .num { position: absolute; left: 0; top: 0; width: 36px !important; height: 36px !important; line-height: 36px !important; font-size: 18px !important; margin: 0 !important; }
+.step:not(:last-child)::before { content: ""; position: absolute; left: 17px; top: 40px; bottom: -16px; width: 2px; background: color-mix(in srgb, var(--main) 30%, transparent); }
+.step strong { font-size: 17px !important; }
+.cta { display: flex !important; align-items: center; justify-content: center; gap: 8px; border-radius: 999px !important; padding: 16px !important; box-shadow: 0 4px 0 rgba(0,0,0,.18); font-size: 16px !important; }
+.cta::before { content: ""; width: 22px; height: 22px; background: currentColor; flex: none; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Crect%20x%3D%273%27%20y%3D%275%27%20width%3D%2718%27%20height%3D%2714%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M3%207l9%206%209-6%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Crect%20x%3D%273%27%20y%3D%275%27%20width%3D%2718%27%20height%3D%2714%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M3%207l9%206%209-6%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+
+/* 書き直し見本：Before → After の矢印 */
+.ba { border-radius: 14px !important; }
+.ba.after { position: relative; margin-top: 30px !important; outline: 2px solid var(--main); }
+.ba.after::before { content: "↓"; position: absolute; top: -27px; left: 50%; width: 34px; height: 34px; margin-left: -17px; border-radius: 50%; background: var(--main); color: var(--on-main); font-weight: 900; font-size: 20px; line-height: 34px; text-align: center; }
+.ba h3::before { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; border-radius: 999px; padding: 1px 10px; margin-right: 8px; vertical-align: 2px; }
+.ba.before h3::before { content: "BEFORE"; background: #888; color: #fff; }
+.ba.after h3::before { content: "AFTER"; background: var(--main); color: var(--on-main); }
+.label { font-size: 13px !important; padding: 3px 12px !important; }
+/* ビフォーは「良い点」ではないので、チェックではなく灰色の点 */
+.ba.before li::before { -webkit-mask: none !important; mask: none !important; width: 7px !important; height: 7px !important; border-radius: 50%; background: #8a8a8a !important; left: 8px !important; top: .72em !important; }
+
+/* 求人ページ：1日の流れを線でつないだ時間割に、先輩の声を吹き出しに */
+ul.day { list-style: none; padding: 0 !important; position: relative; }
+ul.day::before { content: ""; position: absolute; left: 7px; top: 12px; bottom: 12px; width: 2px; background: color-mix(in srgb, var(--main) 30%, transparent); }
+ul.day li { position: relative; padding: 6px 0 6px 30px !important; margin: 0 !important; }
+ul.day li::before { content: ""; position: absolute; left: 1px; top: 14px; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid var(--main); box-sizing: border-box; }
+ul.day b { display: inline-block; min-width: 3.4em; color: var(--main); font-size: 17px; font-weight: 900; }
+.voice { position: relative; border-radius: 16px !important; margin-top: 12px; }
+.voice::before { content: ""; position: absolute; left: 26px; top: -9px; border: 10px solid transparent; border-bottom-color: var(--soft); border-top: 0; }
+.voice .who { display: flex; align-items: center; gap: 8px; }
+.voice .who::before { content: ""; width: 30px; height: 30px; border-radius: 50%; background: var(--main); flex: none; -webkit-mask: none; mask: none; background-image: none; }
+.voice .who::before { background: var(--main) ; -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%278%27%20r%3D%274%27%2F%3E%3Cpath%20d%3D%27M4%2021a8%208%200%200%201%2016%200%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%20preserveAspectRatio%3D%27xMidYMid%20meet%27%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%278%27%20r%3D%274%27%2F%3E%3Cpath%20d%3D%27M4%2021a8%208%200%200%201%2016%200%27%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
+section .pay { font-size: 26px !important; font-weight: 900; }
+.cta-bar a { border-radius: 999px !important; }

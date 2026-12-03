@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>あまみ求人（試作）｜奄美の仕事を探す</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -61,9 +62,10 @@
     <span class="go">サービス案内を見る</span>
   </a>
   <p class="count"><a href="samples.html">求人票の書き直し見本を見る</a></p>
+  <h2 class="list-h">求人の見本</h2>
   <p class="count">求人の見本：5件（すべて架空です。いま募集している求人ではありません）</p>
 
-  <a class="job" href="jobs/yamazakura.html">
+  <a class="job" data-cat="build" href="jobs/yamazakura.html">
     <span class="tag">未経験OK</span>
     <h2>大工見習い募集<span class="sub">道具の名前から教えます</span></h2>
     <p class="company"><span class="nw">やまざくら工務店（従業員8名）</span>｜住宅の新築・リフォーム</p>
@@ -71,7 +73,7 @@
     <p class="meta"><span>奄美市名瀬</span><span>正社員</span><span>年間休日105日</span></p>
   </a>
 
-  <a class="job" href="jobs/cafe.html">
+  <a class="job" data-cat="cafe" href="jobs/cafe.html">
     <span class="tag">未経験OK・シフト相談可</span>
     <h2>カフェスタッフ募集<span class="sub">島の食材を出す小さなカフェ</span></h2>
     <p class="company"><span class="nw">カフェうみねこ（従業員5名）</span>｜カフェ・軽食</p>
@@ -79,7 +81,7 @@
     <p class="meta"><span>奄美市名瀬</span><span>パート・アルバイト</span><span>週3日〜</span></p>
   </a>
 
-  <div class="job">
+  <div class="job" data-cat="care">
     <span class="tag">資格取得支援あり</span>
     <h2>介護スタッフ募集<span class="sub">夜勤なし・日勤のみ</span></h2>
     <p class="company"><span class="nw">デイサービスひまわり（従業員12名）</span>｜介護・デイサービス</p>
@@ -88,7 +90,7 @@
     <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
   </div>
 
-  <div class="job">
+  <div class="job" data-cat="stay">
     <span class="tag">未経験OK</span>
     <h2>宿のフロント・清掃スタッフ募集</h2>
     <p class="company"><span class="nw">ゲストハウスあまみ（従業員6名）</span>｜宿泊・観光</p>
@@ -97,7 +99,7 @@
     <p class="meta">（詳細ページは見本を2件だけ用意しています）</p>
   </div>
 
-  <div class="job">
+  <div class="job" data-cat="shop">
     <span class="tag">土日休み相談可</span>
     <h2>農産物直売所の販売スタッフ募集</h2>
     <p class="company"><span class="nw">あまみ市場（従業員10名）</span>｜小売・直売所</p>

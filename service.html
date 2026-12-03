@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>事業所の方へ｜求人票の書き直し＋求人ページ（応募課金）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -56,14 +57,18 @@
 <main>
   <p style="margin-top:16px;font-size:14px;"><a href="index.html" style="color:var(--main);">← トップ</a>｜<a href="samples.html" style="color:var(--main);">書き直し見本を見る</a></p>
 
-  <section class="card">
-    <p class="price">応募1件 5,000円だけ</p>
-    <p>初期費用・月額は0円。応募がなければ、費用も0円です。</p>
+  <section class="card price-hero" aria-label="料金">
+    <p class="badge"><small>応募1件</small><b>5,000<span>円</span></b><small>だけ</small></p>
+    <ul class="zero">
+      <li>初期費用 <b>0円</b></li>
+      <li>月額 <b>0円</b></li>
+      <li>応募がなければ <b>0円</b></li>
+    </ul>
   </section>
 
   <section class="card">
     <h2>こんなお悩みに</h2>
-    <ul>
+    <ul class="pain">
       <li>求人を出しても応募が来ない</li>
       <li>仕事内容をどう書けば伝わるか分からない</li>
       <li>自分で書くと「やる気のある方歓迎」のような抽象的な文になってしまう</li>
