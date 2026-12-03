@@ -11,6 +11,8 @@
 
 /* 日本語の改行：言葉の途中で折らない（Chrome は lang="ja" で文節ごとに折る）。行の頭に1〜2文字だけ残さない */
 body { word-break: auto-phrase; line-break: strict; }
+/* 2026-12-03 社長「この2列を1列に」：スマホで最後の1〜3文字だけ次の行に落ちないように。日本語は文節で折り返し、段落の最後の行を短くしない（対応していないブラウザは今まで通り） */
+body { word-break: auto-phrase; text-wrap: pretty; }
 h1, h2, h3, header p, .price, .pay, .catch { text-wrap: balance; }
 p, li, td, th { text-wrap: pretty; }
 
