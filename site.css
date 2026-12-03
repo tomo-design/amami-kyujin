@@ -29,6 +29,11 @@ a { color: var(--main); }
 /* 求人一覧の見出し：職種のあとの一言は次の行に（「―」が行の頭に来ないように） */
 .job h2 .sub { display: block; }
 
+/* 2026-12-03 質問票の8つ（service.html） */
+ol.qs { padding-left: 1.6em; }
+ol.qs li { margin-top: 10px; font-weight: bold; }
+ol.qs small { display: block; font-weight: normal; font-size: 14px; color: var(--ink-2); }
+
 /* design: デザインを前に出す（2026-12-03 社長「デザインをもっと前面にだして」・ジェミニーと打ち合わせ）。この下は design-css.js が作る */
 h1, h2, h3, .price, .pay, .catch, .label, .tag, .biz strong, .badge, .cta, .go, .cta-bar a, button, .flow li::before, .step .num, .day b {
   font-family: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
