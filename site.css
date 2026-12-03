@@ -1,11 +1,12 @@
 /* あまみ求人：全ページ共通。色は役の名前で持ち、色を変えるときは :root だけを入れかえる */
 :root {
-  --hero-a: #2e6b62; --hero-b: #5d7f79; --hero-ink: #fff;
-  --main: #2e6b62; --on-main: #fff;
-  --accent: #b3541e; --on-accent: #fff; --em: #b3541e;
-  --bg: #f7f4ee; --soft: #eef4f2;
-  --bar-bg: #444; --bar-ink: #fff;
-  --ink: #2b2b2b; --ink-2: #666; --ink-3: #6b6b6b;
+  /* 2026-12-03 社長が選んだ「B 緑と黄色」（工場登録ページと同じ色） */
+  --hero-a: #005C3A; --hero-b: #00804F; --hero-ink: #FFFFFF;
+  --main: #006B42; --on-main: #FFFFFF;
+  --accent: #FFC400; --on-accent: #15201A; --em: #00804F;
+  --bg: #F6F8F6; --soft: #E2F3EA;
+  --bar-bg: #15201A; --bar-ink: #FFFFFF;
+  --ink: #15201A; --ink-2: #4F5E55; --ink-3: #5C6B62;
 }
 
 /* 日本語の改行：言葉の途中で折らない（Chrome は lang="ja" で文節ごとに折る）。行の頭に1〜2文字だけ残さない */
